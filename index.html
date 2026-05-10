@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarma Xeneize - Cuenta Regresiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <main class="app-container">
+        <header class="header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Boca_Juniors_logo18.svg/500px-Boca_Juniors_logo18.svg.png" alt="Escudo Boca Juniors" class="boca-logo">
+            <h1>ALARMA XENEIZE</h1>
+            <p>Configura la fecha del próximo partido y que comience la cuenta regresiva.</p>
+        </header>
+
+        <section class="config-section" id="configSection">
+            <div class="input-group">
+                <label for="matchDate">Fecha y Hora del Partido:</label>
+                <input type="datetime-local" id="matchDate" required>
+            </div>
+            <button id="btnSetAlarm" class="btn-primary">INICIAR CUENTA REGRESIVA</button>
+        </section>
+
+        <section class="countdown-section hidden" id="countdownSection">
+            <div class="countdown-grid">
+                <div class="time-box">
+                    <span class="time-value" id="days">00</span>
+                    <span class="time-label">DÍAS</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="hours">00</span>
+                    <span class="time-label">HORAS</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="minutes">00</span>
+                    <span class="time-label">MINUTOS</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="seconds">00</span>
+                    <span class="time-label">SEGUNDOS</span>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="btnCalendar" class="btn-secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    ACTIVAR ALARMA DIARIA
+                </button>
+                <button id="btnReset" class="btn-text">Cambiar Fecha</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
